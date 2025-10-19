@@ -8,7 +8,6 @@
       <p class="product-description">{{ product.description }}</p>
       <div class="product-footer">
         <span class="product-price">${{ product.price }}</span>
-        <span class="product-stock">Stock: {{ product.stock }}</span>
       </div>
       <button 
         @click="addToCart" 
