@@ -1,0 +1,16 @@
+# Root .gitignore - workspace-level ignores
+
+# Ignore environment files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Node / frontend
+node_modules/
+dist/
+
+# Misc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
